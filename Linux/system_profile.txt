@@ -1,0 +1,33 @@
+=== Q1 (CO1): LINUX / UNIX SYSTEM PROFILE ===
+Generated on: Sun Nov 29 19:28:39 IST 2026
+
+--- 1. Kernel & OS Information (uname -a) ---
+Darwin Pranshus-MacBook-Pro.local 27.2.0 Darwin Kernel Version 27.2.0: Wed Oct 14 23:47:58 PDT 2026; root:xnu-13432.41.4~25/RELEASE_ARM64_T6050 arm64
+
+--- 2. OS Version (sw_vers) ---
+ProductName:		macOS
+ProductVersion:		27.2.1
+BuildVersion:		26B131
+
+--- 3. Current User & Identity (whoami / id) ---
+pranshu
+uid=501(pranshu) gid=20(staff) groups=20(staff),12(everyone),61(localaccounts),79(_appserverusr),80(admin),81(_appserveradm),701(com.apple.sharepoint.group.1),33(_appstore),98(_lpadmin),100(_lpoperator),204(_developer),250(_analyticsusers),395(com.apple.access_ftp),398(com.apple.access_screensharing),399(com.apple.access_ssh),400(com.apple.access_remote_ae)
+
+--- 4. Current Working Directory (pwd) ---
+/Users/pranshu/Documents/CAPSTONE
+
+--- 5. Shell & Terminal ---
+SHELL=/bin/zsh
+TERM=dumb
+
+--- 6. System Uptime (uptime) ---
+19:28  up 18:09, 1 user, load averages: 1.35 1.77 1.79
+
+--- 7. Disk Usage (df -h) ---
+Filesystem        Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk3s3s1   926Gi    13Gi   681Gi     2%    487k  4.3G    0%   /
+
+--- 8. Hardware Overview (sysctl CPU & Memory) ---
+Apple M5 Pro
+CPU Cores: 15
+Memory (bytes): 25769803776
